@@ -1,0 +1,23 @@
+{
+  "note": "jobs checked every 5 min",
+  "machine": "backups ok · 6/6 sites up",
+  "tiles": [
+    { "name": "Open tasks", "value": 42, "note": "7 closed today" }
+  ],
+  "sections": [
+    {
+      "title": "Jobs",
+      "detail": "18 in all",
+      "cells": [
+        { "name": "Running", "value": 3 },
+        { "name": "Queued", "value": 11 },
+        { "name": "Done", "value": 2 },
+        { "name": "Blocked", "value": 2, "alert": true }
+      ],
+      "lines": ["Next backup tonight at 03:00"]
+    }
+  ],
+  "alarms": [
+    { "title": "nightly-report: late", "critical": false }
+  ]
+}
